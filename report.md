@@ -30,11 +30,11 @@ Q1: Which devices need repair? (D203 Printer, D206 Desktop)
 
 Q2: How many devices of each type? (Desktop 2, Laptop 2, Printer 1, Router 1)
 
-![Query 2](Screenshots/Query%202.png)
+![Query 2](Screenshots/Query%202%20.png)
 
 Q3: Which devices are assigned to a person? (D201 Ali, D202 Sara, D204 Hina, D206 Bilal)
 
-![Query 3](Screenshots/Query%203.png)
+![Query 3](Screenshots/Query%203%20.png)
 
 ## 4. Program test cases
 | Input | Predicted result | Actual result |
