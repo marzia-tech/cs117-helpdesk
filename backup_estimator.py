@@ -14,6 +14,9 @@ total_mb = 0
 for i in range(1, num_files + 1):
     total_mb += get_positive(f"Size of file {i} (MB): ")
 
+copies = int(get_positive("Number of backup copies: "))
+total_mb = total_mb * copies
+
 storage_gb = get_positive("Available storage (GB): ")
 speed_mbps = get_positive("Speed (Mbps): ")
 
@@ -25,5 +28,7 @@ print(f"Estimated time: {seconds:.1f} seconds")
 
 if total_mb <= storage_mb:
     print("The backup FITS.")
+    if (storage_mb - total_mb) < 0.1 * storage_mb:
+        print("Warning: less than 10% storage will remain.")
 else:
     print("The backup does NOT fit.")
